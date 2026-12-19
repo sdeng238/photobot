@@ -2,7 +2,9 @@
 
 Photobot is a self-contained tabletop photobooth that reimagines instant photography as a playful interaction with a machine. Its facial features double as functional components: press one cheek to initiate a photo session, watch the other cheek blink during the countdown, and the robot takes a photo through its open eye before printing it through its mouth. The name "Photobot" is a play on "photobooth", reflecting both the robot-shaped enclosure and the programmable hardware and software that bring it to life.
 
-<img width="800" height="800" alt="IMG_68132-ezgif com-optimize" src="https://github.com/user-attachments/assets/36885edb-fb1c-44af-a866-2798c86246e8" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/36885edb-fb1c-44af-a866-2798c86246e8" width="650" alt="Photobot GIF">
+</p>
 
 ## Requirements
 

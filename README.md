@@ -84,8 +84,8 @@ The enclosure was designed in Onshape as a winking robot head, with facial featu
 6. Attach the rear sliding rails and fit the rear panel.
 7. Connect USB power to the MB adapter and press the shutter to start a photo session.
 
-Note: The 3D-printed mounts were secured to the enclosure with hot glue, with additional support provided by painter's tape where needed.
-
 <p align="center">
   <img src="https://github.com/user-attachments/assets/2b6a340b-e217-4954-900e-0fbe841da9ab" width="400" alt="Assembly">
 </p>
+
+> **Note:** The 3D-printed mounts were secured to the enclosure with hot glue, with additional support provided by painter's tape where needed.
